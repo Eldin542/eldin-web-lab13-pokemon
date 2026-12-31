@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/Eldin542/eldin-web-lab13-pokemon/actions/workflows/ci.yml/badge.svg)
 
-**Live:** eldin-web-lab13-pokemon-production.up.railway.app   <!-- or https://<your-app>.onrender.com -->
+**Live:** https://eldin-web-lab13-pokemon-production.up.railway.app
 
 Type the name of a Pokémon to see its picture, types, height and weight. The page calls its own PHP endpoint (`/api/pokemon.php`), which gets the data from [PokéAPI](https://pokeapi.co/).
 
