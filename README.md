@@ -20,3 +20,6 @@ vendor/bin/phpunit                   # the unit tests
 - Railway builds the `Dockerfile` and deploys `main` only after the CI checks are green
   (*Wait for CI* is on).
 - `/api/health.php` shows which commit is live.
+
+## Red run (not deployed)
+https://github.com/Eldin542/eldin-web-lab13-pokemon/actions/runs/52960074405

@@ -15,7 +15,7 @@ class PokemonTest extends TestCase {
                 'weight'  => 60,
         ];
         
-        $this->assertSame(['name' => 'raichu', 'image' => 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png', 
+        $this->assertSame(['name' => 'Pikachu', 'image' => 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png', 
                         'types' => ['electric'], 'height' => 0.4, 'weight' => 6.0
         ], Pokemon::summarize($raw));
     }
