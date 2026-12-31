@@ -1,6 +1,6 @@
 {
     "name": "student/lab13-pokemon",
-    "description": "IT 2001 Lab 13 starter: a tiny PHP backend that pulls data from a public API",
+    "description": "IT 2001 Lab 13: a small PHP app that shows Pokémon data from PokéAPI",
     "type": "project",
     "require": {
         "php": ">=8.2"

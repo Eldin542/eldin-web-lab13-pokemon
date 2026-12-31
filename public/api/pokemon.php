@@ -7,7 +7,8 @@ use App\Pokemon;
 
 header('Content-Type: application/json');
 
-$name = strtolower(trim($_GET['name'] ?? 'pikachu'));
+$name = $_GET['name'] ?? 'pikachu';
+$name = is_string($name) ? strtolower(trim($name)) : '';
 
 if($name === '') {
     http_response_code(400);
